@@ -1,0 +1,85 @@
+  <header>
+  <style>
+    html, body {
+      height: 100vh; /* 视口高度，高度统一 */
+      margin: 0;      /* 去掉默认外边距 */
+    }
+	body {
+      background-image: url('bg.jpg'); /* 背景图片路径 */
+      background-size: cover;    /* 铺满整个屏幕 */
+      background-position: center; /* 居中显示 */
+      background-repeat: no-repeat; /* 不重复平铺 */
+	  color:white; /* 设置整个页面文字为白色 */
+	  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* 阴影 */ 
+    }
+    .center{
+	  text-align:center; /*让文字居中*/
+	}
+	.text{
+	  font-size:60px
+	}
+	.A{
+	  margin-top:40px;
+	}
+  </style>
+    <h1 class="center text A">ChaoXiuHub</h1>
+    <nav class="center">
+      <a href="index.html">Home</a> |
+      <a href="about.html">About Us</a> |
+      <a href="services.html">Services</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <style>
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .service-item {
+      background: rgba(255,255,255,0.1); /* 半透明背景 */
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      color: white;
+      text-align: center;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+    .service-item h3 {
+      margin-bottom: 10px;
+    }
+  </style>
+  <div class="services">
+    <div class="service-item">
+      <h3>Mobile phone repair</h3>
+      <p>Phone creen replacement,battery replacement,water damage repair,etc</p>
+    </div>
+    <div class="service-item">
+      <h3>Small electronics repair</h3>
+      <p>Repair of headphones,tablets and other digital products</p>
+    </div>
+    <div class="service-item">
+      <h3>Equipment upgrade</h3>
+      <p>Provide system,battery and other software and hardware upgrades for equipment</p>
+    </div>
+    <div class="service-item">
+      <h3>Door-to-door pickup and delivery</h3>
+      <p>Provide convenient door-to-door pickup and delivery service to save your time</p>
+    </div>
+  </div>
+  <footer>
+  <style>
+    .fixed-footer {
+      position: fixed;   /* 固定定位 */
+      bottom: 0;         /* 距离屏幕底部 0 */
+      left: 0;           /* 从左边开始 */
+      width: 100%;       /* 占满整个宽度 */
+      text-align: center;         /* 居中显示文字 */
+      padding: 10px 0;            /* 上下内边距 */
+    }
+  </style>
+    <p class="fixed-footer">2025 ChaoXiuHub Company All rights reserved</p>
+  </footer>
